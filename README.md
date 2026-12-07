@@ -1,23 +1,20 @@
 # CS4500
-## Project Hermes 
+## Final Project
 
-### Introduction 
-This repository houses my class project for CS4500 (Software Engineering). This tool, to summarize is a firewall policy validation tool that allows for custom packet crafting, network, port, and service scans, logs of previous scans, and a web dashboard to interact with it and visualize the data or a command line interface for those who need it. 
+### Introduction:
+This repository houses my class project for CS4500 (Software Engineering). This tool, to summarize, is a firewall policy validation tool that allows for custom frame and packet crafting, host and network port scans, and host and network pinging.
 
 ### Features
 - Custom packet generation
+- Custom frame generation
 - Network scanning
 - Port scanning
-- Service scanning
-- Scan database
-- Data visualization
-- Web dashboard
 - Command line support
 
 ### Project Goals 
 At the end of the project, I want to 
 - Create a tool to efficiently validate firewall policies
-- Learn Typescript for the web dashboard
+- Learn the lower-level details of networking protocols and connectivity
 - Provide some useful resources for the tech community to utilize
 
 ### Status 
