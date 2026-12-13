@@ -1,0 +1,6 @@
+- Unauthorized network scanning may violate laws or organizational policies.
+- Packet generation may cause network disruptions or service outages.
+- IP and MAC spoofing may interfere with legitimate network communications.
+- Scanning may trigger IDS/IPS alerts or automated security responses.
+- Improper configuration may produce inaccurate results.
+- Running Fireball with elevated privileges introduces additional security risks.
